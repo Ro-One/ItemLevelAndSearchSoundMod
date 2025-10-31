@@ -1,6 +1,6 @@
 # [Escape from Duckov Mod] Item Value Rarity & Search Sound
 
-[Chinese ReadMe](./README.md) | | [Korean ReadMe](./README_kr.md)
+[Chinese ReadMe](./README.md) | [Korean ReadMe](./README_kr.md)
 
 **Steam Workshop Link**:  
 https://steamcommunity.com/sharedfiles/filedetails/?id=3588386576
