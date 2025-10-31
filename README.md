@@ -1,6 +1,6 @@
 # [逃离鸭科夫Mod] 物品价值稀有度与搜索音效
 
-[English ReadMe](./README_en.md)
+[English ReadMe](./README_en.md) | [Korean ReadMe](./README_kr.md)
 
 **创意工坊地址**:  
 https://steamcommunity.com/sharedfiles/filedetails/?id=3588386576
